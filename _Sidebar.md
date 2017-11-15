@@ -1,3 +1,3 @@
 ### phina.js について
 
-- [Home](/)
+- [Home]()
