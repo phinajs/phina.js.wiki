@@ -1,1 +1,3 @@
-sidebar
+### phina.js について
+
+- [Home](wiki)
