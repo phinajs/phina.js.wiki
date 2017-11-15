@@ -1,6 +1,7 @@
 ## Let's start game programming
 
 phina.js は JavaScript を使ってゲームやツールを簡単に作ることができるライブラリです。グラフィックスやサウンド・平面幾何や便利なアクセサリまで、ゲームやツールの作成に必用な機能がそろっています。さあ、あなたも phina.js を使ってゲームプログラミングを始めよう！
+[→ Getting Started](wiki/Getting-Started)
 
 ## About
 
