@@ -1,4 +1,4 @@
 ### phina.js について
 
-- [Home](https://github.com/phinajs/phina.js/wiki)
+- [Home](wiki/)
 - [Getting Started](wiki/Getting-Started)
